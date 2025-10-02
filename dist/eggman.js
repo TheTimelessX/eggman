@@ -38,7 +38,7 @@ const egglog_1 = require("./egglog");
 const fragrant_1 = require("fragrant");
 const fs = __importStar(require("fs"));
 const path = __importStar(require("path"));
-const promptSync = __importStar(require("prompt-sync"));
+const promptSync = require("prompt-sync");
 const child_process_1 = require("child_process");
 process.on("uncaughtException", (err) => {
     console.error(err);
