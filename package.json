@@ -1,0 +1,36 @@
+{
+  "name": "eggman",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TheTimelessX/eggman.git"
+  },
+  "bin": {
+    "eggman": "./dist/eggman.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/TheTimelessX/eggman/issues"
+  },
+  "homepage": "https://github.com/TheTimelessX/eggman#readme",
+  "dependencies": {
+    "@types/adm-zip": "^0.5.7",
+    "@types/node-fetch": "^2.6.13",
+    "@types/prompt-sync": "^4.2.3",
+    "adm-zip": "^0.5.16",
+    "fragrant": "^3.4.8",
+    "node-fetch": "^3.3.2",
+    "prompt-sync": "^4.2.0"
+  },
+  "scripts": {
+    "build": "tsc"
+  }
+}
