@@ -1,3 +1,4 @@
+#!/usr/bin/env node
 "use strict";
 var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
     if (k2 === undefined) k2 = k;
@@ -32,13 +33,16 @@ var __importStar = (this && this.__importStar) || (function () {
         return result;
     };
 })();
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
 Object.defineProperty(exports, "__esModule", { value: true });
 const eggopt_1 = require("./eggopt");
 const egglog_1 = require("./egglog");
 const fragrant_1 = require("fragrant");
 const fs = __importStar(require("fs"));
 const path = __importStar(require("path"));
-const promptSync = require("prompt-sync");
+const prompt_sync_1 = __importDefault(require("prompt-sync"));
 const child_process_1 = require("child_process");
 process.on("uncaughtException", (err) => {
     console.error(err);
@@ -66,7 +70,7 @@ usage: eggman [[-h | --help] HELP]
 
                     [[build] BUILD TREE FROM 'eggconf.json' INFO ]
 `;
-let prmpt = promptSync();
+let prmpt = (0, prompt_sync_1.default)();
 let eggopt = new eggopt_1.EggOpt();
 let logger = new egglog_1.EggLog();
 let fragrant = new fragrant_1.Fragrant({

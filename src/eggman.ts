@@ -1,9 +1,10 @@
+#!/usr/bin/env node
 import { EggOpt } from "./eggopt";
 import { EggLog } from "./egglog"
 import { Fragrant } from "fragrant";
 import * as fs from "fs";
 import * as path from "path";
-import * as promptSync from "prompt-sync";
+import promptSync from "prompt-sync";
 import { execSync } from "child_process";
 
 process.on("uncaughtException", (err) => {
